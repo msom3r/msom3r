@@ -1,22 +1,19 @@
-# Omar M. Alsalamh
+![Omar M. Alsalamh — Power and Energy Systems | MATLAB, Excel VBA, Power BI, ETAP and Multisim](./energy.svg)
 
-**Electrical Engineer · Power & Energy Systems · Yanbu Industrial College**
+I’m an electrical engineer in Saudi Arabia. I love writing code that lets me change one assumption in a power system model and watch how the answer shifts.
 
-I teach electrical engineering in Saudi Arabia. My favorite part of coding is turning a question into a model I can experiment with. Change one assumption, run it again, and see what happens.
+## Energy research
 
-## A question I keep coming back to
+> **When can batteries meet peak demand at a lower cost than a gas peaking plant?**
 
-> When does battery storage cost less than a gas peaking plant for meeting peak demand on the Saudi grid?
+For **SASG 2026**, I explored this question for the Saudi grid. I’m especially interested in how the break-even point moves with peak duration, battery costs, and fuel prices.
 
-I explored this question for **SASG 2026**. What interests me most is where the answer changes as peak demand lasts longer, battery costs fall, or fuel prices shift.
+I also study **solar self-consumption** — when it makes financial sense for businesses to store surplus solar power for use after sunset.
 
-## What I build and study
+## How I use code
 
-- **Solar and storage** — I study when it pays for a business to store surplus solar power for use later in the day.
-- **Scheduling tools** — I use VBA to check for clashes across instructors, rooms, and exam times.
-- **Performance dashboards** — I automate recurring reports so teams can see which indicators are falling behind target.
-
-### Tools I use
-
-**Modeling and simulation** &nbsp; `MATLAB` · `ETAP` · `Multisim`  
-**Automation and analytics** &nbsp; `Excel VBA` · `Power BI`
+| Focus | My toolkit |
+| --- | --- |
+| Model power systems and simulate circuits | MATLAB · ETAP · Multisim |
+| Automate repetitive calculations and reporting | Excel VBA |
+| Visualize trends and compare results against targets | Power BI |
