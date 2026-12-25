@@ -2,6 +2,10 @@
 
 I’m an electrical engineer in Saudi Arabia. I love writing code that lets me change one assumption in a power system model and watch how the answer shifts.
 
+[![Open the battery storage vs. gas peaking dashboard. In the R2 daily peak scenario, storage costs 24.2% less.](./peak-preview.svg)](https://msom3r.github.io/battery-storage-vs-gas-peaking/)
+
+[**Explore the interactive dashboard ↗**](https://msom3r.github.io/battery-storage-vs-gas-peaking/) · [Python model and 144 scenarios](https://github.com/msom3r/battery-storage-vs-gas-peaking)
+
 ## Energy research
 
 > **When can batteries meet peak demand at a lower cost than a gas peaking plant?**
