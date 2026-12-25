@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="344" viewBox="0 0 1100 344">
+<defs>
+<linearGradient id="sky"><stop stop-color="#07182d"/><stop offset="1" stop-color="#10445a"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#71dadb" opacity=".12"/></pattern>
+<g id="tower" fill="none" stroke="#97f5ee" stroke-width="2" stroke-linejoin="round"><path d="M-36 0L-10 -118L0 -190L10 -118L36 0M-28 -35L17 -85H-17L28 -35H-28L36 0M28 -35L-36 0M-18 -85L10 -118H-10L18 -85M-8 -132L5 -156H-5L8 -132M-6 -160L-40 -144H40L6 -160M-10 -123L-52 -106H52L10 -123M-40 -144v10M40 -144v10M-52 -106v10M52 -106v10"/></g></defs>
+<rect width="1100" height="344" rx="20" fill="url(#sky)"/><rect width="1100" height="254" fill="url(#grid)"/>
+<circle cx="975" cy="116" r="72" fill="#ffc679" opacity=".1"/><circle cx="975" cy="116" r="53" fill="#ffc679"/>
+<path fill="#125165" d="M500 254L710 195L790 218L980 152L1100 185V254Z"/><path fill="#092439" d="M450 254L715 225L875 193L981 212L1100 176V254Z"/>
+<g fill="none" stroke="#91eae4" stroke-width="1.6"><path d="M600 78Q680 172 818 75Q956 172 1100 36M600 119Q680 212 806 113Q956 212 1100 74M898 75Q1000 174 1100 92M910 113Q1000 214 1100 130"/></g>
+<use href="#tower" x="858" y="209"/><use href="#tower" transform="translate(690 232) scale(.54)"/>
+<g font-family="Arial, sans-serif"><text x="48" y="64" font-size="18" font-weight="bold" letter-spacing="4" fill="#62e7d9">POWER &amp; ENERGY SYSTEMS</text><text x="45" y="139" font-size="62" font-weight="bold" fill="white">Omar M. Alsalamh</text><text x="48" y="190" font-size="25" fill="#c7dfe9">Electrical Engineering  /  Modeling  /  Code</text>
+<path d="M0 254H1100V324Q1100 344 1080 344H20Q0 344 0 324Z" fill="#091528"/><path d="M0 254H1100" stroke="#2a586e"/>
+<g transform="translate(42 281)"><path fill="#ff995a" d="M1 25L12 18L24 2L34 32L16 22Z"/><text x="46" y="26" fill="#eef7ff" font-size="22" font-weight="bold">MATLAB</text></g>
+<g transform="translate(259 281)"><path fill="#55dfac" d="M3 8L16 30H10L0 8ZM10 8L0 30H6L16 8ZM19 4H34V32H19V28H30V21H19V17H30V10H19Z"/><text x="46" y="26" fill="#eef7ff" font-size="22" font-weight="bold">Excel VBA</text></g>
+<g transform="translate(476 281)"><path fill="#ffcf50" d="M0 18H8V34H0ZM12 10H20V34H12ZM24 1H32V34H24Z"/><text x="46" y="26" fill="#eef7ff" font-size="22" font-weight="bold">Power BI</text></g>
+<g transform="translate(693 281)"><path fill="#59c8ff" d="M20 0L4 21H15L11 36L31 13H19Z"/><text x="46" y="26" fill="#eef7ff" font-size="22" font-weight="bold">ETAP</text></g>
+<g transform="translate(910 281)"><path fill="#b59aff" d="M0 15H7V6H15V15H23V26H29V15H36V19H33V30H19V19H11V10H10V19H0Z"/><text x="46" y="26" fill="#eef7ff" font-size="22" font-weight="bold">Multisim</text></g>
+</g></svg>
