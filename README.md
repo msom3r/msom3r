@@ -1,16 +1,22 @@
-## Hi there 👋
+# Omar M. Alsalamh
 
-<!--
-**msom3r/msom3r** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electrical Engineer · Power & Energy Systems · Yanbu Industrial College**
 
-Here are some ideas to get you started:
+I teach electrical engineering in Saudi Arabia. My favorite part of coding is turning a question into a model I can experiment with. Change one assumption, run it again, and see what happens.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## A question I keep coming back to
+
+> When does battery storage cost less than a gas peaking plant for meeting peak demand on the Saudi grid?
+
+I explored this question for **SASG 2026**. What interests me most is where the answer changes as peak demand lasts longer, battery costs fall, or fuel prices shift.
+
+## What I build and study
+
+- **Solar and storage** — I study when it pays for a business to store surplus solar power for use later in the day.
+- **Scheduling tools** — I use VBA to check for clashes across instructors, rooms, and exam times.
+- **Performance dashboards** — I automate recurring reports so teams can see which indicators are falling behind target.
+
+### Tools I use
+
+**Modeling and simulation** &nbsp; `MATLAB` · `ETAP` · `Multisim`  
+**Automation and analytics** &nbsp; `Excel VBA` · `Power BI`
